@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Hasnain Shariq, a 2026 engineering graduate in Hyderabad. Software, data and applied AI project case studies.">
 <title>Hasnain Shariq | Developer Portfolio</title>
-<link rel="stylesheet" href="portfolio-rose.css">
+<link rel="stylesheet" href="portfolio-contact.css">
 <script src="portfolio.js" defer></script>
+<script src="contact.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -65,11 +66,11 @@
 </article>
 <div class="project-list">
 <article class="project">
-<div><p class="kicker">NATURAL LANGUAGE PROCESSING</p><h3>Smart Job Matcher</h3><p>Upload a résumé and add a job description. The app shows which skills it found in both and which requirements it couldn’t find in the résumé.</p></div>
+<div><p class="kicker">AI PROJECT · NATURAL LANGUAGE PROCESSING</p><h3>Smart Job Matcher</h3><p>Upload a résumé and add a job description. The app shows which skills it found in both and which requirements it couldn’t find in the résumé.</p></div>
 <div><ul class="tags"><li>Python</li><li>Streamlit</li><li>spaCy</li><li>scikit-learn</li></ul><p><strong>How it works:</strong> spaCy processes the text, and scikit-learn uses TF-IDF and cosine similarity to score the overlap. The Streamlit app lets users export the comparison as a CSV. The score reflects what’s written, not how qualified someone is.</p></div>
 </article>
 <article class="project" id="cancer-detection">
-<div><p class="kicker">COMPUTER VISION DEMO</p><h3>Cancer Detection System</h3><p>I wrote a small CNN in NumPy to identify an added spot in generated X-ray–like images. The viewer marks the patch that most influenced the model. It doesn’t accept patient scans or diagnose cancer.</p></div>
+<div><p class="kicker">AI PROJECT · COMPUTER VISION</p><h3>Cancer Detection System</h3><p>I wrote a small CNN in NumPy to identify an added spot in generated X-ray–like images. The viewer marks the patch that most influenced the model. It doesn’t accept patient scans or diagnose cancer.</p></div>
 <div><ul class="tags"><li>NumPy CNN</li><li>Pillow</li><li>Flask</li><li>SQLite</li></ul><p><strong>What I found:</strong> After training on 180 generated images, the model got all 60 clean held-out images right. In a separate low-contrast test, it got 43 out of 60. That exposed a weakness the clean test didn’t show. No patient scans were used, and the demo does not diagnose cancer.</p></div>
 </article>
 </div>
@@ -98,13 +99,25 @@
 <div class="cert-grid"><div><h3>AI &amp; Data</h3><ul><li>TCS iON Career Edge: Generative AI Essentials</li><li>Cisco: Introduction to Modern AI</li><li>Dubai One Million Prompters</li><li>Accenture Data Analytics &amp; Visualization</li><li>Advanced Google Analytics</li></ul></div><div><h3>Programming &amp; Databases</h3><ul><li>Cisco: Python Essentials 1</li><li>Cisco: JavaScript Essentials 1</li><li>Cisco: JavaScript Essentials 2</li><li>Getting Started with MongoDB Atlas</li></ul></div><div><h3>Networking &amp; Cybersecurity</h3><ul><li>Cisco: Introduction to Networks</li><li>Cisco: Switching, Routing, and Wireless Essentials</li><li>Cisco: Enterprise Networking, Security, and Automation</li><li>Cisco: Cyber Threat Management</li></ul></div><div><h3>Job Simulations &amp; Professional Skills</h3><ul><li>Goldman Sachs Software Engineering Job Simulation</li><li>Mastercard Cybersecurity Job Simulation (Forage)</li><li>TCS iON Career Edge: Communication Skills</li><li>TCS iON: Introduction to Soft Skills</li></ul></div></div>
 </section>
 <section class="contact shell" id="contact">
-<div><p class="kicker">CONTACT</p><h2>Let’s talk.</h2><p>If you’re hiring for an early-career role or want to ask about a project, email or LinkedIn is the easiest way to reach me.</p></div>
+<div><p class="kicker">CONTACT</p><h2>Get in touch</h2><p>If you’re hiring for an early-career role or want to ask about a project, email or LinkedIn is the easiest way to reach me.</p></div>
 <dl class="contact-list">
 <div><dt>Mobile</dt><dd><a href="tel:+919440244910">+91 94402 44910</a></dd></div>
 <div><dt>Email</dt><dd><a href="mailto:hasnainshariq03@gmail.com">hasnainshariq03@gmail.com</a></dd></div>
 <div><dt>GitHub</dt><dd><a href="https://github.com/hasnainshariq03">hasnainshariq03</a></dd></div>
 <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/hasnain-shariq-b597543a6/">Hasnain Shariq</a></dd></div>
 </dl>
+<form class="contact-form" id="contact-form" aria-describedby="contact-help">
+  <h3>Write a message</h3>
+  <p id="contact-help">This opens a draft in your email app. Nothing is sent until you press Send there.</p>
+  <div class="form-row">
+    <label for="sender-name">Your name <input id="sender-name" name="name" autocomplete="name" maxlength="100" required></label>
+    <label for="sender-email">Your email <input id="sender-email" name="email" type="email" autocomplete="email" maxlength="160" required></label>
+  </div>
+  <label for="message-subject">Subject <input id="message-subject" name="subject" maxlength="120" required></label>
+  <label for="message-body">Message <textarea id="message-body" name="message" rows="5" maxlength="1500" required></textarea></label>
+  <button class="button primary" type="submit">Open email draft</button>
+  <noscript><p>JavaScript is off. Use the email link above to write directly.</p></noscript>
+</form>
 </section>
 </main>
 <footer class="shell">Hasnain Shariq <span>Developer portfolio</span></footer>
