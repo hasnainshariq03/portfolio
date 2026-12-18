@@ -12,19 +12,19 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top shell">
 <a class="wordmark" href="#main" aria-label="Hasnain Shariq home"><span class="monogram" aria-hidden="true">HS</span> Hasnain Shariq</a>
-<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="main">
 <section class="hero shell">
 <div>
 <p class="kicker">DEVELOPER PORTFOLIO · HYDERABAD, INDIA</p>
 <p class="availability">Open to work <span>· Actively seeking my next role</span></p>
-<h1>Hasnain<br><span>Shariq.</span></h1>
-<p class="intro"><strong>Hi, I’m Hasnain Shariq.</strong> I build software for messy inputs and decisions people can double-check. One of my projects caught an $80 discrepancy when it read a damaged invoice scan. I’m a 2026 Computer Science and Design Engineering graduate in Hyderabad, looking for a team where I can build, test, and improve software people rely on.</p>
-<div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button" href="https://github.com/hasnainshariq03">GitHub profile</a></div>
+<div class="hero-identity"><h1><small>Hi, I’m</small> Hasnain<br><span>Shariq.</span></h1></div>
+<p class="role-headline">Software Developer <span aria-hidden="true">|</span> AI &amp; Machine Learning</p><p class="intro">Computer Science and Design Engineering graduate with hands-on projects in computer vision, natural language processing, and document automation. My work includes a <a href="#cancer-detection">NumPy neural network tested on simulated X-rays</a>, a résumé matcher that shows matching and missing skills, and an invoice review app that flags duplicates and total mismatches.</p>
+<div class="actions"><a class="button primary" href="#work">See my projects</a><a class="button" href="https://github.com/hasnainshariq03">GitHub profile</a></div>
 </div>
-<aside class="hero-note">
 <div class="portrait has-photo"><img src="headshot.png" alt="Hasnain Shariq wearing a navy suit" width="1254" height="1254" fetchpriority="high"></div>
+<aside class="hero-note">
 <h2 class="stack-title">Tech stack</h2>
 <dl class="stack-list">
 <div><dt>Languages</dt><dd>Python, Java, C, SQL, JavaScript</dd></div>
@@ -47,12 +47,12 @@
 </div></div>
 </section>
 <section class="work shell" id="work">
-<div class="section-head"><div><p class="kicker">PROJECT CASE STUDIES</p><h2>Selected work</h2></div><p>What I built, why it matters, and what I checked.</p></div>
+<div class="section-head"><div><p class="kicker">THREE PROJECTS</p><h2>Selected work</h2></div><p>Three projects, with a closer look at how each one works.</p></div>
 <article class="featured" id="smartdocs">
 <div class="feature-copy">
-<p class="kicker">FEATURED · SOFTWARE ENGINEERING TAKE-HOME</p>
+<p class="kicker">SOFTWARE ENGINEERING TAKE-HOME</p>
 <h3>SmartDocs Invoice Review</h3>
-<p>Accounts staff shouldn’t have to retype every invoice or catch duplicate bills by memory. This tool puts a draft beside the original and flags problems before a clerk records the invoice.</p>
+<p>I built this for a take-home challenge about a council that paid the same invoice twice. A clerk uploads a PDF or scan and sees the original next to the extracted supplier, invoice number, line items, and totals. The app checks the arithmetic and looks for an existing supplier and invoice number in SQLite, so a renamed copy can still be flagged. The clerk can review the result before recording it.</p>
 <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>Tesseract OCR</li></ul>
 <a class="button" href="https://github.com/hasnainshariq03/smartdocs-invoice-review">Source and demo on GitHub</a>
 </div>
@@ -60,30 +60,30 @@
 <p class="kicker">FROM THE VERIFICATION LOG</p>
 <div class="amounts"><div><strong>$200</strong><span>Original invoice</span></div><div><strong>$280</strong><span>Extracted by OCR</span></div></div>
 <p class="flag">Blocked · $80 mismatch</p>
-<p>A damaged test scan produced the wrong amount. The arithmetic check blocked the record. The app does not make payments.</p>
+<p>On a damaged test invoice, Tesseract read $200 as $280. The arithmetic check blocked the record. I also tested a renamed duplicate and a multi-page invoice to check that page subtotals weren’t counted as line items. The tool never sends a payment.</p>
 </div>
 </article>
 <div class="project-list">
 <article class="project">
-<div><p class="kicker">NATURAL LANGUAGE PROCESSING</p><h3>Smart Job Matcher</h3><p>Compares résumé text with a job description and shows which skills are missing, so the score isn’t a black box.</p></div>
-<div><ul class="tags"><li>Python</li><li>Streamlit</li><li>spaCy</li><li>scikit-learn</li></ul><details><summary>How it works</summary><p>Extracts text and skills, ranks similarity using TF-IDF and cosine similarity, and lets users export results as a CSV. The score measures text similarity, not a candidate’s suitability.</p></details></div>
+<div><p class="kicker">NATURAL LANGUAGE PROCESSING</p><h3>Smart Job Matcher</h3><p>Upload a résumé and add a job description. The app shows which skills it found in both and which requirements it couldn’t find in the résumé.</p></div>
+<div><ul class="tags"><li>Python</li><li>Streamlit</li><li>spaCy</li><li>scikit-learn</li></ul><p><strong>How it works:</strong> spaCy processes the text, and scikit-learn uses TF-IDF and cosine similarity to score the overlap. The Streamlit app lets users export the comparison as a CSV. The score reflects what’s written, not how qualified someone is.</p></div>
 </article>
-<article class="project">
-<div><p class="kicker">COMPUTER VISION DEMO</p><h3>Cancer Detection System</h3><p>A learning project that highlights what influenced a CNN’s decision on a simulated X-ray. It does not diagnose cancer or accept patient scans.</p></div>
-<div><ul class="tags"><li>NumPy CNN</li><li>Pillow</li><li>Flask</li><li>SQLite</li></ul><details><summary>What I checked</summary><p>Trained on 180 generated examples and tested on 60 separate examples. Lower-contrast synthetic images exposed a weakness: 43 of 60 were classified correctly. These results say nothing about performance on real scans.</p></details></div>
+<article class="project" id="cancer-detection">
+<div><p class="kicker">COMPUTER VISION DEMO</p><h3>Cancer Detection System</h3><p>I wrote a small CNN in NumPy to identify an added spot in generated X-ray–like images. The viewer marks the patch that most influenced the model. It doesn’t accept patient scans or diagnose cancer.</p></div>
+<div><ul class="tags"><li>NumPy CNN</li><li>Pillow</li><li>Flask</li><li>SQLite</li></ul><p><strong>What I found:</strong> After training on 180 generated images, the model got all 60 clean held-out images right. In a separate low-contrast test, it got 43 out of 60. That exposed a weakness the clean test didn’t show. No patient scans were used, and the demo does not diagnose cancer.</p></div>
 </article>
 </div>
 </section>
 <section class="about shell" id="about">
 <div><p class="kicker">ABOUT ME</p><h2>Software engineering<br>and applied AI.</h2></div>
-<div><p>I’m a 2026 B.Tech graduate in Computer Science and Design Engineering from Sree Chaitanya Engineering College. I’m interested in early-career roles where I can build, test, and improve software people use.</p><p>My projects span web interfaces, Python services, database-backed workflows, and models whose outputs people can inspect.</p><ul class="tags"><li>Python</li><li>SQL</li><li>Flask</li><li>React</li><li>Git</li></ul></div>
+<div><p>I completed my B.Tech in Computer Science and Design Engineering at Sree Chaitanya Engineering College in 2026.</p><p>I enjoy tracing a problem from what’s on screen back to the code or data that caused it. For my invoice project, I kept a test log showing what each sample should produce and what the app actually returned.</p><ul class="tags"><li>Python</li><li>SQL</li><li>Flask</li><li>React</li><li>Git</li></ul></div>
 </section>
 <section class="capabilities shell" aria-labelledby="tech">
 <p class="kicker">TECHNICAL FOCUS</p>
 <h2 id="tech">What I work with</h2>
 <div class="cap-grid">
 <div><h3>Software Engineering</h3><p>Java, Python, Git, debugging, test cases, and documentation.</p></div>
-<div><h3>Full-Stack Development</h3><p>Connecting browser interfaces, APIs, and persistent data.</p></div>
+<div><h3>Full-Stack Development</h3><p>Flask routes, browser forms, and SQLite records.</p></div>
 <div><h3>Front-End Development</h3><p>HTML, CSS, JavaScript, React, and Streamlit interfaces.</p></div>
 <div><h3>Back-End Development</h3><p>Python, Flask, REST endpoints, and input validation.</p></div>
 <div><h3>Databases &amp; Data Analysis</h3><p>SQL and SQLite for organizing records, checking duplicates, and summarizing results.</p></div>
@@ -93,8 +93,12 @@
 <div><h3>Quality Assurance</h3><p>Manual web testing, edge cases, and expected versus observed results.</p></div>
 </div>
 </section>
+<section class="certifications shell" id="certifications" aria-labelledby="cert-heading">
+<p class="kicker">COURSES &amp; TRAINING</p><h2 id="cert-heading">Certifications</h2>
+<div class="cert-grid"><div><h3>AI &amp; Data</h3><ul><li>TCS iON Career Edge: Generative AI Essentials</li><li>Cisco: Introduction to Modern AI</li><li>Dubai One Million Prompters</li><li>Accenture Data Analytics &amp; Visualization</li><li>Advanced Google Analytics</li></ul></div><div><h3>Programming &amp; Databases</h3><ul><li>Cisco: Python Essentials 1</li><li>Cisco: JavaScript Essentials 1</li><li>Cisco: JavaScript Essentials 2</li><li>Getting Started with MongoDB Atlas</li></ul></div><div><h3>Networking &amp; Cybersecurity</h3><ul><li>Cisco: Introduction to Networks</li><li>Cisco: Switching, Routing, and Wireless Essentials</li><li>Cisco: Enterprise Networking, Security, and Automation</li><li>Cisco: Cyber Threat Management</li></ul></div><div><h3>Job Simulations &amp; Professional Skills</h3><ul><li>Goldman Sachs Software Engineering Job Simulation</li><li>Mastercard Cybersecurity Job Simulation (Forage)</li><li>TCS iON Career Edge: Communication Skills</li><li>TCS iON: Introduction to Soft Skills</li></ul></div></div>
+</section>
 <section class="contact shell" id="contact">
-<div><p class="kicker">CONTACT</p><h2>Let’s talk.</h2><p>Open to early-career roles in software, data, AI, quality assurance, and IT support.</p></div>
+<div><p class="kicker">CONTACT</p><h2>Let’s talk.</h2><p>If you’re hiring for an early-career role or want to ask about a project, email or LinkedIn is the easiest way to reach me.</p></div>
 <dl class="contact-list">
 <div><dt>Mobile</dt><dd><a href="tel:+919440244910">+91 94402 44910</a></dd></div>
 <div><dt>Email</dt><dd><a href="mailto:hasnainshariq03@gmail.com">hasnainshariq03@gmail.com</a></dd></div>
